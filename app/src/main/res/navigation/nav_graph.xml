@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/loginFragment">
+
+    <fragment
+        android:id="@+id/loginFragment"
+        android:name="com.example.login.ui.fragments.LoginFragment"
+        android:label="@string/login_title">
+        <action
+            android:id="@+id/action_loginFragment_to_registerFragment"
+            app:destination="@id/registerFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/registerFragment"
+        android:name="com.example.login.ui.fragments.RegisterFragment"
+        android:label="@string/register_title" />
+
+    <fragment
+        android:id="@+id/leaguesFragment"
+        android:name="com.example.login.ui.fragments.LeaguesFragment"
+        android:label="@string/leagues_title">
+        <action
+            android:id="@+id/action_leaguesFragment_to_leagueFragment"
+            app:destination="@id/leagueFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/leagueFragment"
+        android:name="com.example.login.ui.fragments.LeagueFragment"
+        android:label="@string/league_title">
+        <argument
+            android:name="leagueId"
+            app:argType="string" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/favoritesFragment"
+        android:name="com.example.login.ui.fragments.FavoritesFragment"
+        android:label="@string/favorites_title" />
+
+</navigation>

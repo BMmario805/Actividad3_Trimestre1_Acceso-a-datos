@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "884626464812",
+    "project_id": "loginmariob",
+    "storage_bucket": "loginmariob.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:884626464812:android:8c89b789ae6f59f348f189",
+        "android_client_info": {
+          "package_name": "com.example.login"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBLzZ0rfSuuUrVvNKveFHHb8RC5mxnvjx8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

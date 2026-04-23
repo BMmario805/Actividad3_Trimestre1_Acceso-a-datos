@@ -1,0 +1,82 @@
+{
+  "leagues": [
+    {
+      "id": "laliga",
+      "name": "LaLiga EA Sports",
+      "teams": [
+        {
+          "id": "real_madrid",
+          "name": "Real Madrid",
+          "imageUrl": "https://placehold.co/300x300/FFFFFF/0A2A66?text=Real+Madrid"
+        },
+        {
+          "id": "barcelona",
+          "name": "FC Barcelona",
+          "imageUrl": "https://placehold.co/300x300/F7D116/A50044?text=Barcelona"
+        },
+        {
+          "id": "atletico",
+          "name": "Atletico de Madrid",
+          "imageUrl": "https://placehold.co/300x300/FFFFFF/C8102E?text=Atletico"
+        },
+        {
+          "id": "sevilla",
+          "name": "Sevilla FC",
+          "imageUrl": "https://placehold.co/300x300/FFFFFF/C3002F?text=Sevilla"
+        }
+      ]
+    },
+    {
+      "id": "premier_league",
+      "name": "Premier League",
+      "teams": [
+        {
+          "id": "manchester_city",
+          "name": "Manchester City",
+          "imageUrl": "https://placehold.co/300x300/6CABDD/1C2C5B?text=Man+City"
+        },
+        {
+          "id": "liverpool",
+          "name": "Liverpool",
+          "imageUrl": "https://placehold.co/300x300/C8102E/FFFFFF?text=Liverpool"
+        },
+        {
+          "id": "arsenal",
+          "name": "Arsenal",
+          "imageUrl": "https://placehold.co/300x300/EF0107/FFFFFF?text=Arsenal"
+        },
+        {
+          "id": "chelsea",
+          "name": "Chelsea",
+          "imageUrl": "https://placehold.co/300x300/034694/FFFFFF?text=Chelsea"
+        }
+      ]
+    },
+    {
+      "id": "serie_a",
+      "name": "Serie A",
+      "teams": [
+        {
+          "id": "juventus",
+          "name": "Juventus",
+          "imageUrl": "https://placehold.co/300x300/FFFFFF/000000?text=Juventus"
+        },
+        {
+          "id": "inter",
+          "name": "Inter",
+          "imageUrl": "https://placehold.co/300x300/003B71/FFFFFF?text=Inter"
+        },
+        {
+          "id": "milan",
+          "name": "AC Milan",
+          "imageUrl": "https://placehold.co/300x300/FB090B/000000?text=Milan"
+        },
+        {
+          "id": "napoli",
+          "name": "Napoli",
+          "imageUrl": "https://placehold.co/300x300/008CFF/FFFFFF?text=Napoli"
+        }
+      ]
+    }
+  ]
+}
